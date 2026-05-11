@@ -31933,7 +31933,7 @@ function buildComment(result) {
     '',
     checklistMd,
     '',
-    `[View full report →](${shareUrl})`,
+    `[View full checklist →](${shareUrl})`,
   ].join('\n');
 }
 
