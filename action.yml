@@ -1,0 +1,19 @@
+name: 'QALens PR Analysis'
+description: 'Analyze a pull request with QALens and post the results as a PR comment'
+author: 'QALens'
+branding:
+  icon: 'search'
+  color: 'blue'
+
+inputs:
+  api-key:
+    description: 'QALens API key'
+    required: true
+  api-url:
+    description: 'QALens API base URL'
+    required: false
+    default: 'https://qalens.ai'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
